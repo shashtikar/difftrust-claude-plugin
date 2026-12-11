@@ -10,8 +10,12 @@ You need:
 
 - **Claude Code.** [Install it](https://claude.com/claude-code) if you don't have it yet.
 - **Git**, and a project that is a git repository.
-- **Python 3.8 or newer.** Check by running `python3 --version` (or `python --version`) in a
-  terminal. If it's missing, install it from [python.org](https://www.python.org/downloads/).
+- **Python 3.8 or newer**, which runs the plugin's helper script. Check by running
+  `python3 --version` (or `python --version`) in a terminal. If it's missing, install it from
+  [python.org](https://www.python.org/downloads/).
+
+  There's nothing else to install. The plugin uses only Python's standard library, so it adds no
+  packages and no virtual environment to your computer.
 - **A DiffTrust account.** You don't need to set anything up beforehand: the first time you run
   `/difftrust`, it walks you through signing in.
 

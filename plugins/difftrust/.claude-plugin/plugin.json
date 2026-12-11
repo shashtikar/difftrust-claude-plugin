@@ -1,0 +1,15 @@
+{
+  "name": "difftrust",
+  "version": "0.1.0",
+  "description": "Publish your changes as a pull request on DiffTrust, with the Claude Code sessions that wrote them, by typing /difftrust.",
+  "author": {
+    "name": "DiffTrust",
+    "url": "https://difftrust.com"
+  },
+  "homepage": "https://difftrust.com",
+  "license": "MIT",
+  "keywords": ["code-review", "pull-request", "agent-traces", "difftrust"],
+  "network": {
+    "hosts": ["difftrust.com"]
+  }
+}

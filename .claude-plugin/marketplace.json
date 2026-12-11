@@ -1,0 +1,20 @@
+{
+  "name": "difftrust",
+  "owner": {
+    "name": "DiffTrust",
+    "url": "https://difftrust.com"
+  },
+  "metadata": {
+    "description": "Claude Code plugins from DiffTrust: review AI-written code beside the agent sessions that wrote it."
+  },
+  "plugins": [
+    {
+      "name": "difftrust",
+      "source": "./plugins/difftrust",
+      "description": "Publish your changes as a pull request on DiffTrust, with the Claude Code sessions that wrote them, by typing /difftrust.",
+      "version": "0.1.0",
+      "category": "development",
+      "homepage": "https://difftrust.com"
+    }
+  ]
+}
